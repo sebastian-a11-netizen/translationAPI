@@ -5,4 +5,5 @@ numpy==2.5.5
 sentencepiece==0.2.3
 PyYAML==6.0.4
 torch==2.15.0+cpu
+huggingface_hub==2.6.0
 git+https://github.com/tether-ai-research/qvac-translatepsy-euro-nano.git@2a51da3e05653c412199b6365b2b1dcf7c05b71f
