@@ -1,0 +1,8 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+fastapi==0.165.1
+uvicorn==0.55.0
+numpy==2.5.5
+sentencepiece==0.2.3
+PyYAML==6.0.4
+torch==2.15.0+cpu
+git+https://github.com/tether-ai-research/qvac-translatepsy-euro-nano.git@2a51da3e05653c412199b6365b2b1dcf7c05b71f
