@@ -4,8 +4,6 @@ venv/
 __pycache__/
 *.py[cod]
 *.egg-info/
-models/
-qvac-nmt/
 .env
 .env.*
 !.env.example

@@ -2,9 +2,9 @@
 from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel
 
-from euronano_translator import translate
+from ollama_translator import translate
 
-app = FastAPI(title="EuroNano Translation API")
+app = FastAPI(title="TranslateGemma 4B Translation API")
 
 
 class TranslationRequest(BaseModel):
@@ -16,7 +16,7 @@ class TranslationRequest(BaseModel):
 @app.get("/")
 def home():
     return {
-        "message": "EuroNano Translation API is running successfully."
+        "message": "TranslateGemma 4B Translation API is running successfully."
     }
 
 
